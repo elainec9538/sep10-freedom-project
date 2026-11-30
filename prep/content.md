@@ -115,6 +115,7 @@ A fishing submarine with trapdoors that could be opened whenever the people want
 * People could fish inside the submarine.
 * Plunge into the waters with gear for protections and swimming in deeper waters and be able to swim back without having to do all the work to swim back down.
 * High quality windows in the submarine so people who only came to accompany the people that are fishing to simply record or enjoy the spectacles of marine life.
+* Unable to flood.
 
 Decoy fish that has sensors whose difficulty to catch is interchangeable.
 * Helps people practice their fishing skills.
