@@ -117,6 +117,7 @@ A fishing submarine with trapdoors that could be opened whenever the people want
 * High quality windows in the submarine so people who only came to accompany the people that are fishing to simply record or enjoy the spectacles of marine life.
 * Unable to flood.
 * Staircase leads down to the trapdoor so people can climb on board or not get splashed easily.
+![](https://assets.simpleviewinc.com/simpleview/image/upload/c_limit,q_75,w_1200/v1/crm/catalinaislandccvb/sub-16_1B160111-F4EE-416B-AD21A4D58C1A3DC2_c98e076a-6bd0-49eb-9c29e780387dd7df.jpg)
 
 Decoy fish that has sensors whose difficulty to catch is interchangeable.
 * Helps people practice their fishing skills.
