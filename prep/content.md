@@ -116,15 +116,22 @@ A fishing submarine with trapdoors that could be opened whenever the people want
 * Plunge into the waters with gear for protections and swimming in deeper waters and be able to swim back without having to do all the work to swim back down.
 * High quality windows in the submarine so people who only came to accompany the people that are fishing to simply record or enjoy the spectacles of marine life.
 * Unable to flood.
+* Staircase leads down to the trapdoor so people can climb on board or not get splashed easily.
 
 Decoy fish that has sensors whose difficulty to catch is interchangeable.
 * Helps people practice their fishing skills.
 * Will be very fun and profits would skyrocket.
 * Are similar to the actual, live, real fish that can also act like fishes.
-* However, it tries to run away every time one would try to change the difficulty.
+* However, it tries to run away every time one tries to change the difficulty.
+  * Remote controls to change the difficulty.
 
 A form of technology to stop the fishes in their place through waves of energy.
 * Makes fish easier to catch by hand.
 * Easier to track.
 * Reduces pollution since people may not lose their items in the water and pollute the waters.
+
+A fish looking device that releases fish attractants and could be a tool to see what is in the water.
+* Allows one to see the area where they are fishing easier.
+* Could attract fish so they are easier to catch.
+  * Can be a fun game where people use the device as something where fish can chase after the gadget.
 
