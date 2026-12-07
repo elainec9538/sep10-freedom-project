@@ -135,4 +135,5 @@ A fish looking device that releases fish attractants and could be a tool to see 
 * Allows one to see the area where they are fishing easier.
 * Could attract fish so they are easier to catch.
   * Can be a fun game where people use the device as something where fish can chase after the gadget.
+![](https://upload.wikimedia.org/wikipedia/commons/9/9c/Star_D_contemporary_2013_trout_fish_decoy.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original)
 
