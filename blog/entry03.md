@@ -6,6 +6,7 @@ The central idea of the freedom project is to create a presentation of how the s
 To start off, my first idea was the submarine from a game I used to play often called, [Stardew Valley](https://stardewvalleywiki.com/Stardew_Valley_Wiki), which is a cozy, open ended RPG game.
 ![](https://static0.thegamerimages.com/wordpress/wp-content/uploads/2024/03/stardew-valley-fishing-in-night-market-submarine.jpg?q=49&fit=crop&w=825&dpr=2)
 
+
 ## Engineering Design Process
 
 
