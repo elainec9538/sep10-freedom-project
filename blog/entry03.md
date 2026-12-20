@@ -27,8 +27,6 @@ A fish looking device that releases fish attractants and could be a tool to see 
 * Could attract fish so they are easier to catch.
 * Can be a fun game where people use the device as something where fish can chase after the gadget.
 
-The reason for these creations is that I believe that fishing should be fun and something that people should try out every now and then through different forms whether or not it is competitive fishing or for commercial reasons.
-
 ## Engineering Design Process
 By this point, my plans have shifted from spreading awareness of keeping marine life safe and the impacts of fishing to how we can have fun while fishing and prevent pollution for where fish live. The next stage of the process may be creating a simpler break down of our topic and technologies before we jump into creating the presentation with HTML, CSS and so on.
 
@@ -36,10 +34,10 @@ By this point, my plans have shifted from spreading awareness of keeping marine 
 ### Critical Thinking
 Even though I have some components of this, I improved other aspects of critical thinking like reasoning and evaluating how one thing can improve or make my topic more intriguing and profitable. I also took other people's ideas into retrospective and how it can work alongside my original idea to produce a better result.
 ### Dedication
-Despite having hobbies that I have left unattended due to school work and burn out as of late, I have obsessively put my focus on making things perfect or good enough towards my work rather than focusing on spending all my time on one thing, but something that can also help my future at the cost of the other.
-## Summary
+Despite having hobbies that I have left unattended due to school work and burn out as of late, I have obsessively put my focus on making things perfect or good enough towards my school work rather than focusing on spending all my time on one thing, but something that can also help my future at the cost of another.
 
-Text
+## Summary
+To conclude, I believe that fishing should be fun and something that people should try out every now and then through different forms whether or not it is competitive fishing or for commercial reasons. 
 
 [Previous](entry02.md) | [Next](entry04.md)
 
