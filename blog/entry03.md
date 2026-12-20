@@ -5,7 +5,11 @@ The central idea of the freedom project is to create a presentation of how the s
 
 To start off, my first idea was the submarine from a game I used to play often called, [Stardew Valley](https://stardewvalleywiki.com/Stardew_Valley_Wiki), which is a cozy, open ended RPG game.
 ![](https://static0.thegamerimages.com/wordpress/wp-content/uploads/2024/03/stardew-valley-fishing-in-night-market-submarine.jpg?q=49&fit=crop&w=825&dpr=2)
-
+The submarine, like the one in the game, would have trapdoors that open and close whenever it gets to a certain point.
+* People could fish inside the submarine.
+* Plunge into the waters with gear for protections and swimming in deeper waters and be able to swim back without having to do all the work to swim back down.
+* High quality windows in the submarine so people who only came to accompany the people that are fishing to simply record or enjoy the spectacles of marine life.
+* Staircase leads down to the trapdoor so people can climb on board or not get splashed easily.
 
 ## Engineering Design Process
 
